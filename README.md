@@ -37,8 +37,8 @@ Because this is a **zero-backend, highly deployable static frontend**, setup is 
 
 1. **Clone the repository**:
    ```bash
-   git clone [your-repo-link]
-   cd kura-sushi
+   git clone https://github.com/sffjacob/theworldismyoyster.git
+   cd Oyster
    ```
 2. **Install Dependencies**:
    ```bash
