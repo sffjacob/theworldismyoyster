@@ -1,8 +1,6 @@
 # 🌟 The World Is My Oyster
 **A Vibe-Coded Multi-Agent Spiritual & Financial Counselor**
 
-![Project Banner](/public/images/tarot/theworld.jpeg) *(Replace this with a screenshot of the app)*
-
 ## 📖 The Problem
 When facing pivotal life decisions—such as career transitions or major investments—people often seek multi-dimensional guidance. However, consulting diverse experts (e.g., Financial Advisors, Astrologers, Tarot Readers) individually is disjointed, time-consuming, and expensive. There is a lack of cohesive synthesis between Eastern metaphysics, Western esoterica, and hard financial strategy.
 
