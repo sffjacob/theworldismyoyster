@@ -2,7 +2,7 @@
 **Subtitle**: A vibe-coded, multi-agent concierge synthesizing Astrology, Tarot, Bazi, and Wealth insights
 
 ## 1. Selected Track
-**Freestyle / Concierge Agents**
+**Freestyle Agents**
 *The World Is My Oyster* acts as a highly personalized, holistic spiritual and financial concierge. It fuses traditional Eastern metaphysics (Bazi/Four Pillars) and Western esoterica (Astrology, Tarot) with real-time financial market mock-analysis to provide users with multi-dimensional life guidance.
 
 ## 2. Project Overview & The "Wow" Factor
