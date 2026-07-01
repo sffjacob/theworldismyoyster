@@ -1,5 +1,5 @@
-# Title: The World Is My Oyster – A Multi-Agent Spiritual & Financial Counselor
-**Subtitle**: An intensive vibe-coded mystical portal utilizing parallel agent orchestration, tool-calling, and robust security guardrails to synthesize Astrology, Tarot, Bazi, and Wealth insights.
+# Title: The World Is My Oyster
+**Subtitle**: A vibe-coded, multi-agent concierge synthesizing Astrology, Tarot, Bazi, and Wealth insights
 
 ## 1. Selected Track
 **Freestyle / Concierge Agents**
@@ -37,9 +37,8 @@ The architecture was intentionally designed as a purely static Frontend (React +
 The application features a custom `callWithRetry` exponential backoff wrapper. By intelligently parsing Google AI Studio's `429 Quota Exceeded` errors, the system calculates precise sleep delays to smoothly navigate strict API limit throttles.
 
 ## 5. Submission Links
-- **Public Codebase (GitHub)**: [Insert GitHub Repo Link Here]
-- **Video Demonstration**: [Insert YouTube/Loom Video Link Here]
-- *(Optional)* **Live Demo**: [Insert Vercel Link Here - Note: Not required if shown in video]
+- **Public Codebase (GitHub)**: https://github.com/sffjacob/theworldismyoyster.git
+- **Video Demonstration**: https://youtu.be/Rh7xOtU9UPU
 
 ---
 *Created for the AI Agents: Intensive Vibe Coding Capstone Project on Kaggle.*
